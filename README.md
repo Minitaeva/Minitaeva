@@ -10,7 +10,7 @@ My research focuses on mathematical modeling, systems analysis, optimal control,
 
 ## Online Profiles
 
-| Profile | h-index (CV) |
+| Profile | h-index |
 | --- | ---: |
 | [ORCID](https://orcid.org/0000-0002-9197-4219) | — |
 | [ResearchGate](https://www.researchgate.net/profile/Alina-Minitaeva-2) | 6 |
